@@ -1,0 +1,19 @@
+# ADS regenerated simulation files (netlists, temporary run data)
+simulation/
+*.log
+*.tmp
+
+# OpenAccess / ADS lock files
+*.cdslck
+*.cdslck.*
+*.lck
+
+# Python cache from ADS scripting
+__pycache__/
+*.pyc
+
+# OS and editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
