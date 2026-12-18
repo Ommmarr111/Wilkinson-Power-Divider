@@ -1,0 +1,16 @@
+<!DOCTYPE Substrate>
+<SubstrateModel>
+    <stack SPECIFIED_PURPOSES="" BAL_TYPE="NONE" PURPOSE_TREATMENT="USE_ALL_EXCEPT_SPECIFIED" BAL_NUM="0">
+        <material BAL_TYPE="INHERIT" BAL_NUM="0" materialname="AIR"/>
+        <interface BAL_TYPE="INHERIT" BAL_NUM="0" materialname="PERFECT_CONDUCTOR" thick="" thickunit="micron"/>
+        <material BAL_TYPE="INHERIT" BAL_NUM="0" materialname="FR_4" thick="1.5" thickunit="millimeter"/>
+        <interface BAL_TYPE="INHERIT" BAL_NUM="0" materialname="" thick="" thickunit="micron"/>
+        <material BAL_TYPE="INHERIT" BAL_NUM="0" materialname="AIR"/>
+    </stack>
+    <layers>
+        <layer expand="1" subtype="0" processRole="1" sheet="0" bottomrough="" layer="16" angle="90" index="0" precedence="0" negative="0" toprough="" materialname="Copper" pinsOnly="0" thick="-0.035" thickunit="millimeter"/>
+        <layer expand="1" subtype="0" processRole="1" sheet="0" bottomrough="" layer="1" angle="90" index="1" precedence="0" negative="0" toprough="" materialname="Copper" pinsOnly="0" thick="0.035" thickunit="millimeter"/>
+    </layers>
+    <vias/>
+    <substrates/>
+</SubstrateModel>
